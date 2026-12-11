@@ -1,0 +1,6 @@
+pandas
+numpy
+scikit-learn>=1.4
+joblib
+lxml
+shapely>=2.0
